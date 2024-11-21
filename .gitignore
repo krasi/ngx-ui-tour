@@ -56,11 +56,10 @@ typings/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
 .DS_Store
 
-dist/
 .ng_build/
 /.idea
 /.yarn
 /.nx
+config.bat
